@@ -1,0 +1,78 @@
+/* ===================== UNCHEAP (premium) — warm neutrals + tangerine ===================== */
+.v-pro {
+  --bg: #FBF8F4; --surface: #FFFFFF; --ink: #1C1917; --ink2: #57534E; --ink3: #A29C96; --line: #EEE8E1;
+  --fill: #F4EFE9; --accent: #FF5A1F; --accent-2: #FF8A4C; --peach: #FFEDE3; --danger: #E5372B; --ok: #22C55E;
+  background: var(--bg); color: var(--ink); letter-spacing: -.15px;
+}
+.v-pro .pad { padding: 0 20px; }
+.v-pro .ico { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex: none; display: block; }
+.v-pro .ico.s { width: 18px; height: 18px; }
+.v-pro .ico.xs { width: 15px; height: 15px; stroke-width: 2; }
+
+.v-pro .lt { font-size: 32px; font-weight: 700; letter-spacing: -.9px; margin: 6px 0 0; }
+.v-pro h1 { font-size: 29px; line-height: 1.12; font-weight: 700; letter-spacing: -.9px; margin: 0; }
+.v-pro h2 { font-size: 21px; font-weight: 700; letter-spacing: -.5px; margin: 0; }
+.v-pro h3 { font-size: 17px; font-weight: 650; letter-spacing: -.3px; margin: 0; }
+.v-pro .muted { color: var(--ink2); font-size: 15px; line-height: 1.45; }
+.v-pro .small { font-size: 12px; line-height: 1.5; color: var(--ink3); }
+.v-pro .small u { color: var(--ink2); text-decoration-color: #CFC8C0; text-underline-offset: 2px; }
+
+.v-pro .nav { height: 50px; display: grid; grid-template-columns: 44px 1fr 44px; align-items: center; padding: 0 12px; }
+.v-pro .nav .t { font-size: 17px; font-weight: 650; text-align: center; }
+.v-pro .nav .ib { width: 38px; height: 38px; border-radius: 19px; display: grid; place-items: center; background: var(--surface); box-shadow: 0 0 0 1px var(--line); }
+
+.v-pro .field-l { font-size: 13px; font-weight: 600; color: var(--ink); margin: 0 0 7px; }
+.v-pro .field { height: 52px; border-radius: 14px; background: var(--surface); box-shadow: 0 0 0 1px var(--line), 0 1px 2px rgba(28,25,23,.04);
+  padding: 0 15px; font-size: 16px; display: flex; align-items: center; gap: 10px; }
+.v-pro .field.ph { color: var(--ink3); }
+.v-pro .field.err { box-shadow: 0 0 0 1.5px var(--danger), 0 0 0 5px rgba(229,55,43,.10); }
+.v-pro .help { font-size: 12.5px; color: var(--ink3); margin: 7px 2px 0; line-height: 1.4; }
+.v-pro .help.err { color: var(--danger); display: flex; gap: 6px; align-items: center; font-weight: 550; }
+
+.v-pro .btn { height: 54px; border-radius: 16px; display: flex; align-items: center; justify-content: center; gap: 9px; width: 100%;
+  font-size: 16.5px; font-weight: 650; background: var(--ink); color: #fff; letter-spacing: -.2px;
+  box-shadow: 0 1px 0 rgba(255,255,255,.12) inset, 0 6px 16px rgba(28,25,23,.18); }
+.v-pro .btn.out { background: var(--surface); color: var(--ink); box-shadow: 0 0 0 1px var(--line), 0 1px 2px rgba(28,25,23,.05); }
+.v-pro .link { font-size: 15px; font-weight: 600; color: var(--ink); text-decoration: underline; text-decoration-color: #D6CEC5; text-underline-offset: 4px; text-align: center; }
+.v-pro .alink { color: var(--accent); font-weight: 600; font-size: 14px; }
+
+.v-pro .card { background: var(--surface); border-radius: 20px; box-shadow: 0 0 0 1px var(--line), 0 2px 8px rgba(28,25,23,.04); }
+.v-pro .row { display: flex; align-items: center; gap: 13px; height: 50px; padding: 0 16px; font-size: 15.5px; }
+.v-pro .row + .row { box-shadow: 0 -1px 0 var(--line); }
+.v-pro .row .ico { color: var(--ink2); }
+.v-pro .row .val { margin-left: auto; color: var(--ink3); font-size: 14.5px; }
+.v-pro .row .chev { color: #C9C2BA; width: 17px; height: 17px; }
+.v-pro .row .val + .chev { margin-left: 4px; }
+.v-pro .row > .chev:only-of-type { margin-left: auto; }
+.v-pro .glabel { font-size: 13px; font-weight: 600; color: var(--ink3); margin: 22px 4px 8px; }
+
+.v-pro .chip { display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 14px; border-radius: 18px; font-size: 14px; font-weight: 550;
+  background: var(--surface); box-shadow: 0 0 0 1px var(--line); color: var(--ink); }
+.v-pro .chip.on { background: var(--ink); color: #fff; box-shadow: none; }
+.v-pro .chip.soft { background: var(--peach); color: #B23A0E; box-shadow: none; }
+
+.v-pro .tabs { position: absolute; left: 0; right: 0; bottom: 0; height: 88px; background: rgba(251,248,244,.94);
+  box-shadow: 0 -1px 0 var(--line); display: flex; justify-content: space-around; padding-top: 10px; z-index: 30; }
+.v-pro .tabs div { width: 72px; display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 10.5px; font-weight: 550; color: var(--ink3); }
+.v-pro .tabs .on { color: var(--ink); }
+.v-pro .tabs .on .ico { stroke-width: 2.1; }
+
+.v-pro .sk { background: linear-gradient(100deg, #F1ECE6 0%, #F1ECE6 calc(var(--sh,50%) - 18%), #FAF7F3 var(--sh,50%), #F1ECE6 calc(var(--sh,50%) + 18%), #F1ECE6 100%); border-radius: 10px; }
+.v-pro .switch { width: 51px; height: 31px; border-radius: 16px; background: var(--accent); position: relative; flex: none; margin-left: auto; }
+.v-pro .switch::after { content: ""; position: absolute; right: 2px; top: 2px; width: 27px; height: 27px; border-radius: 14px; background: #fff; box-shadow: 0 2px 5px rgba(0,0,0,.18); }
+
+.v-pro .tile { border-radius: 20px; display: grid; place-items: center; position: relative; overflow: hidden; }
+.v-pro .tile svg.food { width: 64%; height: 64%; }
+.v-pro .add { position: absolute; right: 8px; bottom: 8px; width: 32px; height: 32px; border-radius: 16px; background: #fff; display: grid; place-items: center;
+  box-shadow: 0 2px 6px rgba(28,25,23,.12); color: var(--ink); }
+.v-pro .add .ico { width: 16px; height: 16px; stroke-width: 2.2; }
+.v-pro .pname { font-size: 14.5px; font-weight: 600; margin-top: 9px; letter-spacing: -.2px; }
+.v-pro .punit { font-size: 12.5px; color: var(--ink3); margin-top: 1px; }
+.v-pro .pprice { font-size: 14.5px; font-weight: 650; margin-top: 3px; }
+
+.v-pro .toast { position: absolute; left: 16px; right: 16px; bottom: 44px; height: 56px; border-radius: 18px; background: var(--ink); color: #fff; z-index: 40;
+  display: flex; align-items: center; gap: 11px; padding: 0 16px; font-size: 15px; font-weight: 550; box-shadow: 0 16px 36px rgba(28,25,23,.28); }
+.v-pro .toast .ok { width: 24px; height: 24px; border-radius: 12px; background: var(--ok); display: grid; place-items: center; }
+.v-pro .toast .ok .ico { width: 14px; height: 14px; stroke: #fff; stroke-width: 2.8; }
+.v-pro .kv { display: flex; justify-content: space-between; font-size: 14.5px; color: var(--ink2); height: 25px; align-items: center; }
+.v-pro .kv b { color: var(--ink); font-weight: 650; }

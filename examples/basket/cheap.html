@@ -1,19 +1,16 @@
 <!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Basket — built without the skill</title><link rel="stylesheet" href="styles.css">
+<title>Basket — built without the skill</title><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="premium.css"><link rel="stylesheet" href="phone.css">
 <style>
-body{margin:0;background:#eceef1;font-family:-apple-system,system-ui,sans-serif;color:#111}
-header{padding:32px 40px 8px}header h1{margin:0;font-size:24px}header p{margin:6px 0 0;color:#5c6068}
-header a{color:#111}
-.grid{display:flex;flex-wrap:wrap;gap:36px;padding:28px 40px 60px}
-figure{margin:0}figcaption{font-size:13px;color:#5c6068;margin-top:12px;text-align:center;font-weight:600}
-.phone{width:414px;height:868px;border-radius:62px;background:#0d0d0f;padding:12px;box-shadow:0 30px 60px rgba(0,0,0,.18)}
-.phone>.scr{border-radius:50px}
-.island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:122px;height:35px;border-radius:18px;background:#000;z-index:60}
+body{margin:0;background:#F1EEEA;font-family:-apple-system,system-ui,sans-serif;color:#1C1917}
+header{padding:36px 48px 8px}header h1{margin:0;font-size:26px;letter-spacing:-.6px}header p{margin:6px 0 0;color:#57534E}
+header a{color:#1C1917}
+.grid{display:flex;flex-wrap:wrap;gap:44px;padding:32px 48px 72px}
+figure{margin:0}figcaption{font-size:13px;color:#78716C;margin-top:16px;text-align:center;font-weight:600}
 </style></head><body>
 <header><h1>Basket — built without the skill</h1><p>Same brief, same model. Compare: <a href="cheap.html">without the skill</a> · <a href="uncheap.html">with uncheap-the-ui</a></p></header>
 <div class="grid" id="g"></div>
-<script src="screens.js"></script>
+<script src="screens.js"></script><script src="premium.js"></script>
 <script>
 const B=window.BASKET;document.getElementById('g').innerHTML=B.cheap.map((h,i)=>
- '<figure><div class="phone">'+h.replace('<div class="sb">','<div class="island"></div><div class="sb">')+'</div><figcaption>'+(i+1)+' · '+B.meta[i].name+'</figcaption></figure>').join('');
+ '<figure><div class="phone"><i class="btn-side b-act"></i><i class="btn-side b-vu"></i><i class="btn-side b-vd"></i><i class="btn-side b-pw"></i>'+h.replace('<div class="sb"','<div class="island"></div><div class="sb"')+'</div><figcaption>'+(i+1)+' · '+B.meta[i].name+'</figcaption></figure>').join('');
 </script></body></html>

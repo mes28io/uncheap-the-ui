@@ -1,0 +1,11 @@
+{
+  "name": "uncheap-the-ui",
+  "owner": { "name": "mes28io" },
+  "plugins": [
+    {
+      "name": "uncheap-the-ui",
+      "source": "./",
+      "description": "12 rules that stop your agent from shipping cheap-feeling UI."
+    }
+  ]
+}

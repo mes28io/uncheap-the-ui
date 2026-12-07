@@ -1,0 +1,10 @@
+{
+  "name": "uncheap-the-ui",
+  "version": "1.0.0",
+  "description": "Use when designing, building, or reviewing app UI (iOS/SwiftUI, React Native, web) to catch the details that make an app feel cheap and fix them so it feels premium.",
+  "author": { "name": "mes28io" },
+  "homepage": "https://github.com/mes28io/uncheap-the-ui",
+  "repository": "https://github.com/mes28io/uncheap-the-ui",
+  "license": "MIT",
+  "keywords": ["ui", "ux", "design", "swiftui", "react-native", "web", "skill"]
+}
